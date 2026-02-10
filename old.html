@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+    <head>
+      <title>CS50B Week 5 Example</title>
+      <!-- character set meta -->
+      <meta charset="utf-8">
+      <!-- include meta viewport element -->
+      <meta name="viewport" content="width=device-width,inital-scale=1">
+      <!-- load the bootstrap stylesheet from CDN (eventually we will use a local copy of the file) -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+      <!-- load the bootstrap icons after bs css but before your custom css -->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+      <!-- load the fontawesome stylesheet from CDN -->
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.12.1/css/all.css">
+      <!-- load your own custom style css after all of the third-party vendor-provided css -->
+      <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+      <!-- HTML rule: id attributes must each be unique in a single html file -->
+      <!-- responsive grid has container - row - col structure -->
+      <main class="container-fluid">
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+          <div class="container-fluid">
+            <!-- navbar-brand for logo -->
+            <a class="navbar-brand" href="#">Demo</a>
+            <!-- navbar-toggler is only shown when navbar is in responsive mobile mode 3-bar -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainnav" aria-controls="mainnav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- everything in navbar-collapse will be hidden on mobile and toggled to show/hide -->
+            <div class="collapse navbar-collapse" id="mainnav">
+              <!-- navbar-nav holds the hierarchical structure of li and ul -->
+              <ul class="navbar-nav">
+                <!-- li with nav-item -->
+                <li class="nav-item">
+                  <!-- a with nav-link and use addl class active (1) to show current page in site -->
+                  <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Features</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Pricing</a>
+                </li>
+                <!-- dropdown addl class needed for nav-item class -->
+                <li class="nav-item dropdown">
+                  <!-- dropdown-toggle addl class to enable open and close of dropdown-menu on click -->
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Dropdown link
+                  </a>
+                  <!-- nested ul for each dropdown-menu -->
+                  <ul class="dropdown-menu">
+                    <!-- no class for li in dropdown-menu -->
+                    <li>
+                      <!-- just a with dropdown-item -->
+                      <a class="dropdown-item" href="#">Action</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#">Another action</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#">Something else here</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <h1><i class="bi bi-basket"></i> Hello!</h1>
+        <div class="row">
+          <div class="col-12 col-md-3 col-lg-2">
+            <h2><i class="fas fa-hand-scissors"></i> Col 1</h2>
+            <div class="accordion" id="accord1">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="accord1head1">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#accord1coll1" aria-expanded="true" aria-controls="accord1coll1">
+                    Accordion Item #1
+                  </button>
+                </h2>
+                <div id="accord1coll1" class="accordion-collapse collapse show" aria-labelledby="accord1head1" data-bs-parent="#accord1">
+                  <div class="accordion-body">
+                    <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="accord1head2">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accord1coll2" aria-expanded="false" aria-controls="accord1coll2">
+                    Accordion Item #2
+                  </button>
+                </h2>
+                <div id="accord1coll2" class="accordion-collapse collapse" aria-labelledby="accord1head2" data-bs-parent="#accord1">
+                  <div class="accordion-body">
+                    <strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="accord1head3">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accord1coll3" aria-expanded="false" aria-controls="accord1coll3">
+                    Accordion Item #3
+                  </button>
+                </h2>
+                <div id="accord1coll3" class="accordion-collapse collapse" aria-labelledby="accord1head3" data-bs-parent="#accord1">
+                  <div class="accordion-body">
+                    <strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-3 col-lg-2">
+            <h2>Col 2</h2>
+            <div class="accordion" id="accord2">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="accord2head1">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#accord2coll1" aria-expanded="true" aria-controls="accord2coll1">
+                    Accordion Item #1
+                  </button>
+                </h2>
+                <div id="accord2coll1" class="accordion-collapse collapse show" aria-labelledby="accord2head1" data-bs-parent="#accord2">
+                  <div class="accordion-body">
+                    <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="accord2head2">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accord2coll2" aria-expanded="false" aria-controls="accord2coll2">
+                    Accordion Item #2
+                  </button>
+                </h2>
+                <div id="accord2coll2" class="accordion-collapse collapse" aria-labelledby="accord2head2" data-bs-parent="#accord2">
+                  <div class="accordion-body">
+                    <strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="accord2head3">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accord2coll3" aria-expanded="false" aria-controls="accord2coll3">
+                    Accordion Item #3
+                  </button>
+                </h2>
+                <div id="accord2coll3" class="accordion-collapse collapse" aria-labelledby="accord2head3" data-bs-parent="#accord2">
+                  <div class="accordion-body">
+                    <strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-3 col-lg-2">
+            <h2>Col 3</h2>
+            <div class="btn-group-vertical btn-group-lg customfullwidth" role="group" aria-label="Article menu">
+              <button 
+                type="button" 
+                class="btn btn-info" 
+                data-bs-toggle="tooltip" 
+                data-bs-placement="top" 
+                data-bs-title="Tooltip on top">
+                Article 1
+              </button>
+              <button type="button" class="btn btn-info">
+                Article 2
+              </button>
+              <button 
+                type="button" 
+                class="btn btn-info" 
+                data-bs-toggle="tooltip" 
+                data-bs-placement="bottom" 
+                data-bs-title="User favorite!">
+                Article 3
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+      
+      <!-- load the bootstrap bundle JavaScript library from CDN AS THE LAST CHILD OF BODY -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+
+      <!-- add our own custom javascript AFTER we load the bootstrap js file -->
+      <script>
+        // next line of js finds all elements with data-bs-toggle="tooltip" in page
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        // next line calls the bs js code to enable the event detection to enable tooltip behavior
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+      </script>
+    </body>
+</html>
